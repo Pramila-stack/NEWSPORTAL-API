@@ -1,0 +1,48 @@
+{% extends "newsportal/base.html" %}
+{% block content %}
+
+<!-- Breaking News Ticker -->
+{% include "newsportal/home/breaking_news.html" %}
+
+<!-- Main Content Area -->
+<div class="container mt-4">
+    <div class="row">
+        <!-- Main News Section -->
+        <div class="col-lg-8">
+            <!-- Featured Story -->
+            
+            {% include "newsportal/home/left/featured_posts.html" %}
+
+            <!-- Trending News Grid/List -->
+             {% include "newsportal/home/left/trending_news.html" %}
+             
+             
+             <!-- Weekly Top News Section -->
+             {% include "newsportal/home/left/weekly_top_news.html" %}
+             
+            </div>
+            
+            <!-- Sidebar -->
+            <div class="col-lg-4">
+                <div class="position-sticky sticky-sidebar-offset">
+                    <!-- Adjust top based on navbar height -->
+                    <!-- Most Popular -->
+                    
+                    {% include "newsportal/home/right/most_popular.html" %} 
+                    
+                    <!-- Advertisement -->
+                    {% include "newsportal/home/right/advertisement.html" %} 
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+{% endblock content %}
